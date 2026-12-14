@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reparación de línea blanca en CDMX y Estado de México | Lavadoras, refrigeradores y estufas</title>
+<meta name="description" content="Reparación de línea blanca en CDMX y Estado de México: lavadoras, secadoras, refrigeradores, estufas y más. Atención de 7:00 a 20:00 h. Cuéntanos tu falla por WhatsApp.">
+<meta name="theme-color" content="#061A21">
+<meta property="og:title" content="Reparación de línea blanca en CDMX y Estado de México">
+<meta property="og:description" content="Lavadoras, secadoras, refrigeradores, estufas y más. Atención de 7:00 a 20:00 h. Cuéntanos tu falla por WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<script>
+  /* Clase js: solo con JavaScript se aplican los estados ocultos de las animaciones. */
+  (function(){var r=document.documentElement;r.classList.add('js','is-loading');
+  function fallback(){
+    if(window.__lbReady){return;}
+    r.classList.add('no-motion');
+    r.classList.remove('is-loading');
+  }
+  setTimeout(fallback,2600);})();
+</script>
+<link rel="stylesheet" href="styles.css">
+<noscript><style>#loader{display:none}html.is-loading{overflow:auto}</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Reparación de línea blanca CDMX y Edomex",
+  "description": "Reparación de línea blanca en la Ciudad de México y el Estado de México: lavadoras, secadoras, refrigeradores, estufas y lavavajillas. Atención de 7:00 a 20:00 h por WhatsApp.",
+  "telephone": "+525521969152",
+  "serviceType": "Reparación de línea blanca",
+  "areaServed": ["Ciudad de México", "Estado de México"],
+  "openingHoursSpecification": { "@type": "OpeningHoursSpecification", "opens": "07:00", "closes": "20:00" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"¿Qué equipos reparan?","acceptedAnswer":{"@type":"Answer","text":"Trabajamos con línea blanca: lavadoras, secadoras, refrigeradores, estufas, lavavajillas y más. Si no ves el tuyo, escríbenos y te decimos."} },
+    {"@type":"Question","name":"¿En qué zonas dan servicio?","acceptedAnswer":{"@type":"Answer","text":"En la Ciudad de México y el Estado de México. Dinos tu colonia o municipio por WhatsApp para confirmarlo."} },
+    {"@type":"Question","name":"¿Cuál es el horario?","acceptedAnswer":{"@type":"Answer","text":"De 7:00 a 20:00 h. Si nos escribes fuera de horario, te respondemos al abrir."} },
+    {"@type":"Question","name":"¿Cuánto cuesta una reparación?","acceptedAnswer":{"@type":"Answer","text":"Depende del equipo, la marca y la falla. Cuéntanos qué pasa y te orientamos por WhatsApp."} },
+    {"@type":"Question","name":"¿Cómo pido una revisión?","acceptedAnswer":{"@type":"Answer","text":"Escríbenos por WhatsApp con el equipo, la marca y qué falla, o usa el formulario de esta página. Te respondemos para coordinar."} },
+    {"@type":"Question","name":"Mi estufa huele a gas, ¿qué hago?","acceptedAnswer":{"@type":"Answer","text":"Cierra la llave de paso, ventila el lugar y no uses fuego ni interruptores. Cuando sea seguro, escríbenos."} }
+  ]
+}
+</script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script defer src="script.js"></script>
+</head>
+<body>
+
+<!-- Íconos reutilizables -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-wash" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="3"/><circle cx="12" cy="14" r="5"/><circle cx="7.5" cy="5.5" r=".8"/><path d="M11 5.5h5"/></symbol>
+    <symbol id="i-dry" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="3"/><circle cx="12" cy="14" r="5"/><path d="M9.5 14c.8-1 1.7 1 2.5 0s1.7 1 2.5 0"/><path d="M7.5 5.5h.01M11 5.5h5"/></symbol>
+    <symbol id="i-fridge" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M6 10h12M9 5v2M9 13v4"/></symbol>
+    <symbol id="i-stove" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2.5"/><circle cx="8" cy="8" r="2"/><circle cx="16" cy="8" r="2"/><rect x="6" y="13" width="12" height="5" rx="1"/></symbol>
+    <symbol id="i-dish" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="M3 8h18"/><circle cx="12" cy="14.5" r="3.5"/><path d="M6.5 5.5h.01M9 5.5h.01"/></symbol>
+    <symbol id="i-other" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 115 .5c0 1.7-2.5 2-2.5 3.5"/><path d="M12 17h.01"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3 11c.6.5 1 1.2 1 2h4c0-.8.4-1.5 1-2a6 6 0 00-3-11z"/></symbol>
+    <symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-all" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+  </defs>
+</svg>
+
+<!-- Cargador -->
+<div id="loader" role="status" aria-live="polite" aria-label="Cargando la página">
+  <div class="loader__half loader__half--top"></div>
+  <div class="loader__half loader__half--bot"></div>
+  <div class="loader__core">
+    <div class="loader__orb">
+      <svg class="loader__ring" viewBox="0 0 150 150" aria-hidden="true">
+        <circle class="loader__ring-bg" cx="75" cy="75" r="70"/>
+        <circle id="loaderArc" class="loader__ring-arc" cx="75" cy="75" r="70" pathLength="100" transform="rotate(-90 75 75)"/>
+      </svg>
+      <svg class="loader__dots" viewBox="0 0 150 150" aria-hidden="true"><circle cx="75" cy="75" r="62" fill="none" stroke="#4FD8F2" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round"/></svg>
+      <svg id="loaderEmblem" class="loader__emblem" viewBox="0 0 64 64" aria-hidden="true">
+        <defs><clipPath id="loaderClip"><circle cx="32" cy="35" r="13.5"/></clipPath></defs>
+        <rect x="4" y="4" width="56" height="56" rx="16" fill="#061A21" stroke="#0AA6C8" stroke-width="2"/>
+        <g clip-path="url(#loaderClip)"><g id="loaderLevel" class="loader__level"><path d="M10 35c4-5 8 5 12 0s8 5 12 0 8 5 12 0 8 5 12 0V70H10z" fill="#0AA6C8" opacity=".55"/></g></g>
+        <circle cx="32" cy="35" r="15" fill="none" stroke="#0AA6C8" stroke-width="3"/>
+        <path d="M20 35c4-5 8 5 12 0s8 5 12 0" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="17" cy="14" r="2.5" fill="#FF7A1A"/><circle cx="25" cy="14" r="2.5" fill="#fff" opacity=".5"/><rect x="36" y="11.5" width="14" height="5" rx="2.5" fill="#fff" opacity=".18"/>
+      </svg>
+    </div>
+    <p id="loaderNum" class="loader__num">000%</p>
+    <p id="loaderStatus" class="loader__status">Encendiendo sistema…</p>
+  </div>
+</div>
+
+<div class="progress" aria-hidden="true"></div>
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<!-- Cabecera -->
+<header class="header" id="header">
+  <div class="header__in">
+    <a class="brand" href="#inicio" aria-label="Reparación de línea blanca, ir al inicio">
+      <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="16" fill="#061A21" stroke="#0AA6C8" stroke-width="2"/><circle cx="32" cy="35" r="15" fill="none" stroke="#0AA6C8" stroke-width="3"/><path d="M20 35c4-5 8 5 12 0s8 5 12 0" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><circle cx="17" cy="14" r="2.5" fill="#FF7A1A"/><circle cx="25" cy="14" r="2.5" fill="#fff" opacity=".5"/><rect x="36" y="11.5" width="14" height="5" rx="2.5" fill="#fff" opacity=".18"/></svg>
+      <span class="brand__txt"><strong>Reparación de línea blanca</strong><small>CDMX · Edomex</small></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#equipos">Equipos</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#cobertura">Cobertura</a>
+      <a href="#faq">Preguntas</a>
+    </nav>
+    <a class="btn btn--spark btn--sm header__cta" href="#contacto" data-wa data-msg="Hola, quiero que revisen un equipo de línea blanca."><span>Escríbenos</span><i class="arr" aria-hidden="true">→</i></a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu__nav" aria-label="Menú móvil">
+    <a href="#equipos" style="--n:0">Equipos</a>
+    <a href="#proceso" style="--n:1">Proceso</a>
+    <a href="#cobertura" style="--n:2">Cobertura</a>
+    <a href="#faq" style="--n:3">Preguntas</a>
+    <a href="#contacto" style="--n:4">Contacto</a>
+  </nav>
+  <a class="btn btn--spark menu__cta" href="#contacto" data-wa data-msg="Hola, quiero que revisen un equipo de línea blanca." style="--n:5"><span>Quiero mi diagnóstico por WhatsApp</span><i class="arr" aria-hidden="true">→</i></a>
+</div>
+
+<nav class="dots" aria-label="Capítulos de la página">
+  <a href="#inicio" data-dot="inicio"><span>Inicio</span></a>
+  <a href="#falla" data-dot="falla"><span>Cuando falla</span></a>
+  <a href="#equipos" data-dot="equipos"><span>Equipos</span></a>
+  <a href="#proceso" data-dot="proceso"><span>Proceso</span></a>
+  <a href="#cine" data-dot="cine"><span>Revisión</span></a>
+  <a href="#promesas" data-dot="promesas"><span>Por qué escribirnos</span></a>
+  <a href="#cobertura" data-dot="cobertura"><span>Cobertura</span></a>
+  <a href="#diagnostico" data-dot="diagnostico"><span>Tu mensaje</span></a>
+  <a href="#faq" data-dot="faq"><span>Preguntas</span></a>
+  <a href="#contacto" data-dot="contacto"><span>Contacto</span></a>
+</nav>
+
+<main id="contenido">
+
+<!-- 5.1 HERO -->
+<section class="hero" id="inicio" aria-labelledby="hero-title" data-chapter>
+  <div class="hero__bg" aria-hidden="true">
+    <div class="hero__grid"></div>
+    <div class="hero__blob hero__blob--cyan"></div>
+    <div class="hero__blob hero__blob--spark"></div>
+    <canvas id="bubbles"></canvas>
+  </div>
+  <div class="container hero__wrap">
+    <div class="hero__copy">
+      <p class="kicker"><i class="kicker__dot" aria-hidden="true"></i>Reparación de línea blanca · CDMX y Edomex</p>
+      <h1 id="hero-title">
+        <span class="mask"><span class="mask__in" style="--n:0">Reparación de línea blanca</span></span>
+        <span class="mask"><span class="mask__in" style="--n:1">para que tu hogar</span></span>
+        <span class="mask"><span class="mask__in" style="--n:2"><span class="grad-text">no se detenga.<svg class="uline" viewBox="0 0 300 12" preserveAspectRatio="none" aria-hidden="true"><path pathLength="100" d="M2 8C80 2 200 12 298 4"/></svg></span></span></span>
+      </h1>
+      <div class="pill" aria-hidden="true">
+        <span class="pill__word"><span class="pill__flip" id="pillWord">Tu lavadora</span></span>
+        <span class="pill__state" id="pillState" data-s="fail"><i></i><b>FALLA DETECTADA</b></span>
+      </div>
+      <p class="lead hero__lead">Cuéntanos qué le pasa a tu equipo por WhatsApp. Te atendemos en CDMX y Estado de México, de 7:00 a 20:00 h.</p>
+      <div class="hero__cta">
+        <a class="btn btn--spark" href="#contacto" data-wa data-msg="Hola, quiero que revisen un equipo de línea blanca."><span>Quiero mi diagnóstico por WhatsApp</span><i class="arr" aria-hidden="true">→</i></a>
+        <a class="btn btn--ghost" href="#proceso"><span>Ver cómo trabajamos</span><i class="arr" aria-hidden="true">↓</i></a>
+      </div>
+      <p class="micro"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-time"/></svg>Atención de 7:00 a 20:00 h · CDMX y Estado de México</p>
+    </div>
+
+    <div class="hero__machine">
+      <div class="machine" id="heroMachine" data-state="fail" aria-hidden="true">
+        <div class="machine__enter">
+          <div class="machine__tilt">
+            <!-- base y sombra -->
+            <svg class="ml ml--base" viewBox="0 0 400 520" focusable="false">
+              <ellipse cx="200" cy="506" rx="150" ry="12" fill="#000" opacity=".35"/>
+              <ellipse cx="200" cy="506" rx="120" ry="6" fill="none" stroke="#0AA6C8" stroke-opacity=".5"/>
+            </svg>
+            <!-- cuerpo -->
+            <svg class="ml ml--body" viewBox="0 0 400 520" focusable="false">
+              <defs>
+                <linearGradient id="gBody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B2A34"/><stop offset="1" stop-color="#061A21"/></linearGradient>
+                <linearGradient id="gScan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4FD8F2" stop-opacity="0"/><stop offset=".85" stop-color="#4FD8F2" stop-opacity=".28"/><stop offset="1" stop-color="#4FD8F2" stop-opacity=".95"/></linearGradient>
+                <linearGradient id="gSide" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4FD8F2" stop-opacity=".28"/><stop offset=".22" stop-color="#4FD8F2" stop-opacity="0"/></linearGradient>
+                <clipPath id="clipBody"><rect x="40" y="20" width="320" height="480" rx="36"/></clipPath>
+                <clipPath id="clipScreen"><rect x="72" y="52" width="150" height="46" rx="8"/></clipPath>
+              </defs>
+              <rect class="m-body" x="40" y="20" width="320" height="480" rx="36" fill="url(#gBody)" stroke="#0AA6C8" stroke-width="2"/>
+              <rect x="40" y="20" width="320" height="480" rx="36" fill="url(#gSide)"/>
+              <g class="m-panel">
+                <rect x="60" y="40" width="280" height="72" rx="16" fill="#061A21" stroke="#0AA6C8" stroke-opacity=".55"/>
+                <rect x="72" y="52" width="150" height="46" rx="8" fill="#03141a" stroke="#4FD8F2" stroke-opacity=".5"/>
+                <g clip-path="url(#clipScreen)">
+                  <path d="M72 62H222M72 75H222M72 88H222" stroke="#0AA6C8" stroke-opacity=".18"/>
+                  <path class="m-osc" d="M32 75q10-20 20 0t20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0" fill="none" stroke="#4FD8F2" stroke-width="2"/>
+                </g>
+                <circle class="m-btn m-btn--1" cx="245" cy="66" r="6" fill="#FF7A1A"/>
+                <circle class="m-btn" cx="267" cy="66" r="6" fill="none" stroke="#4FD8F2"/>
+                <circle class="m-btn" cx="289" cy="66" r="6" fill="none" stroke="#4FD8F2"/>
+                <g class="m-knob"><circle cx="313" cy="82" r="15" fill="#0B2A34" stroke="#4FD8F2"/><path d="M313 82V70" stroke="#FF7A1A" stroke-width="3" stroke-linecap="round"/></g>
+              </g>
+              <g clip-path="url(#clipBody)"><rect class="m-scan" x="40" y="-70" width="320" height="70" fill="url(#gScan)"/></g>
+            </svg>
+            <!-- puerta -->
+            <svg class="ml ml--door" viewBox="0 0 400 520" focusable="false">
+              <defs>
+                <clipPath id="clipGlass"><circle cx="200" cy="300" r="100"/></clipPath>
+                <radialGradient id="gGlass" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#0E4A5C" stop-opacity=".55"/><stop offset="1" stop-color="#03141a" stop-opacity=".95"/></radialGradient>
+              </defs>
+              <circle class="m-housing" cx="200" cy="300" r="136" fill="#061A21" stroke="#0AA6C8" stroke-opacity=".4"/>
+              <circle class="m-ticks" cx="200" cy="300" r="126" fill="none" stroke="#4FD8F2" stroke-width="10" stroke-dasharray="2.4 10.79"/>
+              <circle class="m-ring2" cx="200" cy="300" r="114" fill="none" stroke="#0AA6C8" stroke-width="2" stroke-dasharray="5 7"/>
+              <circle class="m-rim" cx="200" cy="300" r="104" fill="none" stroke="#0AA6C8" stroke-width="4"/>
+              <circle cx="200" cy="300" r="100" fill="url(#gGlass)"/>
+              <g clip-path="url(#clipGlass)">
+                <g class="m-level">
+                  <path class="m-water m-water--b" d="M-10 300q25-14 50 0t50 0 50 0 50 0 50 0 50 0 50 0 50 0V430H-10z" fill="#0AA6C8" opacity=".28"/>
+                  <path class="m-water" d="M-10 304q25-14 50 0t50 0 50 0 50 0 50 0 50 0 50 0 50 0V430H-10z" fill="#0AA6C8" opacity=".42"/>
+                </g>
+                <g class="m-drum">
+                  <path d="M240 288c10-14 30-8 28 8s-24 22-30 8z" fill="#0AA6C8" opacity=".5"/>
+                  <path d="M150 318c-4-16 14-26 26-16s2 30-12 28z" fill="#3EE6C3" opacity=".55"/>
+                  <path d="M196 238c12-6 26 2 22 14s-26 12-28 2z" fill="#fff" opacity=".3"/>
+                </g>
+                <circle class="m-bub" cx="170" cy="380" r="4" fill="none" stroke="#4FD8F2"/>
+                <circle class="m-bub m-bub--2" cx="215" cy="390" r="3" fill="none" stroke="#fff" stroke-opacity=".7"/>
+                <circle class="m-bub m-bub--3" cx="245" cy="375" r="5" fill="none" stroke="#4FD8F2"/>
+                <circle class="m-bub m-bub--4" cx="190" cy="395" r="2.5" fill="#fff" opacity=".6"/>
+              </g>
+              <path d="M138 262a76 76 0 0136-34" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="5" stroke-linecap="round"/>
+              <circle class="m-led" cx="200" cy="468" r="4" fill="#3EE6C3"/>
+            </svg>
+            <!-- líneas de conexión -->
+            <svg class="ml ml--lines" viewBox="0 0 400 520" focusable="false">
+              <path class="m-link" d="M-8 345L92 322"/><circle cx="92" cy="322" r="3" fill="#4FD8F2"/>
+              <path class="m-link" d="M408 440L300 408"/><circle cx="300" cy="408" r="3" fill="#4FD8F2"/>
+              <path class="m-link" d="M-8 76L60 76"/><circle cx="60" cy="76" r="3" fill="#4FD8F2"/>
+              <path class="m-link" d="M408 236L318 262"/><circle cx="318" cy="262" r="3" fill="#4FD8F2"/>
+            </svg>
+            <!-- tarjetas HUD -->
+            <div class="hud hud--1"><div class="hud__pop"><div class="hud__in"><i></i><span>MOTOR</span><b>EN MARCHA</b></div></div></div>
+            <div class="hud hud--2"><div class="hud__pop"><div class="hud__in"><i></i><span>DESAGÜE</span><b>OK</b></div></div></div>
+            <div class="hud hud--3"><div class="hud__pop"><div class="hud__in"><i></i><span>TARJETA</span><b>REVISADA</b></div></div></div>
+            <div class="hud hud--4"><div class="hud__pop"><div class="hud__in"><i></i><span>PUERTA</span><b>SELLADA</b></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero__scroll" aria-hidden="true"><span class="mouse"><i></i></span><small>Desliza</small></div>
+</section>
+
+<!-- 5.2 FRANJA CRUZADA -->
+<div class="cross" aria-hidden="true">
+  <div class="ribbon ribbon--a"><div class="ribbon__track">
+    <div class="ribbon__grp"><span>LAVADORAS</span><b>✦</b><span>SECADORAS</span><b>✦</b><span>REFRIGERADORES</span><b>✦</b><span>ESTUFAS</span><b>✦</b><span>LAVAVAJILLAS</span><b>✦</b><span>LAVADORAS</span><b>✦</b><span>SECADORAS</span><b>✦</b><span>REFRIGERADORES</span><b>✦</b><span>ESTUFAS</span><b>✦</b><span>LAVAVAJILLAS</span><b>✦</b></div>
+    <div class="ribbon__grp"><span>LAVADORAS</span><b>✦</b><span>SECADORAS</span><b>✦</b><span>REFRIGERADORES</span><b>✦</b><span>ESTUFAS</span><b>✦</b><span>LAVAVAJILLAS</span><b>✦</b><span>LAVADORAS</span><b>✦</b><span>SECADORAS</span><b>✦</b><span>REFRIGERADORES</span><b>✦</b><span>ESTUFAS</span><b>✦</b><span>LAVAVAJILLAS</span><b>✦</b></div>
+  </div></div>
+  <div class="ribbon ribbon--b"><div class="ribbon__track">
+    <div class="ribbon__grp"><span>CDMX</span><b>✦</b><span>ESTADO DE MÉXICO</span><b>✦</b><span>DE 7:00 A 20:00 H</span><b>✦</b><span>WHATSAPP</span><b>✦</b><span>CDMX</span><b>✦</b><span>ESTADO DE MÉXICO</span><b>✦</b><span>DE 7:00 A 20:00 H</span><b>✦</b><span>WHATSAPP</span><b>✦</b><span>CDMX</span><b>✦</b><span>ESTADO DE MÉXICO</span><b>✦</b></div>
+    <div class="ribbon__grp"><span>CDMX</span><b>✦</b><span>ESTADO DE MÉXICO</span><b>✦</b><span>DE 7:00 A 20:00 H</span><b>✦</b><span>WHATSAPP</span><b>✦</b><span>CDMX</span><b>✦</b><span>ESTADO DE MÉXICO</span><b>✦</b><span>DE 7:00 A 20:00 H</span><b>✦</b><span>WHATSAPP</span><b>✦</b><span>CDMX</span><b>✦</b><span>ESTADO DE MÉXICO</span><b>✦</b></div>
+  </div></div>
+</div>
+
+<!-- 5.3 CUANDO FALLA -->
+<section class="falla section section--paper" id="falla" aria-labelledby="falla-title" data-chapter>
+  <div class="container">
+    <header class="sec-head">
+      <p class="eyebrow">01 · Cuando falla</p>
+      <h2 id="falla-title" data-reveal="words">Un electrodoméstico descompuesto detiene a toda la casa.</h2>
+    </header>
+    <div class="falla__stack">
+      <article class="falla__card falla__card--1" style="--i:0">
+        <span class="falla__num" aria-hidden="true">01</span>
+        <div class="falla__txt">
+          <h3>La ropa se acumula.</h3>
+          <p>La lavadora se queda a media vuelta y la canasta no deja de crecer.</p>
+        </div>
+        <div class="falla__vis" aria-hidden="true">
+          <svg viewBox="0 0 200 200" class="v-drum">
+            <circle cx="100" cy="100" r="80" class="st"/>
+            <circle cx="100" cy="100" r="64" class="st thin"/>
+            <g class="v-drum__spin"><path d="M100 44v112M44 100h112M60 60l80 80M140 60l-80 80" class="st thin"/><path d="M118 70c12-8 28 0 24 14s-22 14-28 4z" fill="#0AA6C8" opacity=".5"/><path d="M62 120c-4-14 12-22 22-14s2 26-10 24z" fill="#FF7A1A" opacity=".5"/></g>
+            <circle cx="100" cy="100" r="7" fill="#FF7A1A"/>
+          </svg>
+          <span class="chip chip--fail"><i></i>CICLO INTERRUMPIDO</span>
+        </div>
+      </article>
+      <article class="falla__card falla__card--2" style="--i:1">
+        <span class="falla__num" aria-hidden="true">02</span>
+        <div class="falla__txt">
+          <h3>La comida no puede esperar.</h3>
+          <p>Un refrigerador que ya no enfría convierte el súper en una carrera contra el reloj.</p>
+        </div>
+        <div class="falla__vis" aria-hidden="true">
+          <div class="thermo"><div class="thermo__tube"><i></i></div><div class="thermo__bulb"></div><ul><li>8°</li><li>4°</li><li>0°</li></ul></div>
+          <span class="chip chip--fail"><i></i>FUERA DE RANGO</span>
+        </div>
+      </article>
+      <article class="falla__card falla__card--3" style="--i:2">
+        <span class="falla__num" aria-hidden="true">03</span>
+        <div class="falla__txt">
+          <h3>La cocina se frena.</h3>
+          <p>Sin estufa, hasta lo más simple se complica.</p>
+        </div>
+        <div class="falla__vis" aria-hidden="true">
+          <svg viewBox="0 0 200 200" class="v-burners">
+            <rect x="14" y="14" width="172" height="172" rx="18" class="st thin"/>
+            <g class="st"><circle cx="58" cy="58" r="26"/><circle cx="142" cy="58" r="26"/><circle cx="58" cy="142" r="26"/><circle cx="142" cy="142" r="26"/></g>
+            <g class="st thin"><circle cx="58" cy="58" r="12"/><circle cx="142" cy="58" r="12"/><circle cx="58" cy="142" r="12"/><circle cx="142" cy="142" r="12"/></g>
+            <path class="v-spark" d="M142 128l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#FF7A1A"/>
+          </svg>
+          <span class="chip chip--fail"><i></i>SIN FLAMA</span>
+        </div>
+      </article>
+      <article class="falla__card falla__card--4" style="--i:3" data-reveal="fade">
+        <span class="falla__num" aria-hidden="true">✓</span>
+        <div class="falla__txt">
+          <h3>La buena noticia: se puede resolver.</h3>
+          <p>Cuéntanos qué pasó y lo revisamos.</p>
+          <a class="btn btn--ink" href="#contacto" data-wa data-msg="Hola, necesito que revisen mi equipo, ya lo necesito funcionando."><span>Ya lo necesito funcionando</span><i class="arr" aria-hidden="true">→</i></a>
+        </div>
+        <div class="falla__vis falla__vis--chips" aria-hidden="true">
+          <span class="chip chip--swap" style="--d:0"><i></i><span class="off">CICLO INTERRUMPIDO</span><span class="on">EN MARCHA</span></span>
+          <span class="chip chip--swap" style="--d:1"><i></i><span class="off">FUERA DE RANGO</span><span class="on">EN MARCHA</span></span>
+          <span class="chip chip--swap" style="--d:2"><i></i><span class="off">SIN FLAMA</span><span class="on">EN MARCHA</span></span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 5.4 EQUIPOS -->
+<section class="equipos section section--white blueprint" id="equipos" aria-labelledby="equipos-title" data-chapter>
+  <div class="container">
+    <header class="sec-head">
+      <p class="eyebrow">02 · Equipos</p>
+      <h2 id="equipos-title" data-reveal="words">Los equipos que mueven tu casa.</h2>
+      <p class="lead" data-reveal="up" data-delay="200">Elige el tuyo y cuéntanos qué le pasa.</p>
+    </header>
+    <ul class="bento">
+      <li class="bento__item bento__item--wash" data-reveal="up">
+        <article class="bcard tilt">
+          <div class="bcard__glow" aria-hidden="true"></div>
+          <div class="bcard__ill ill ill--wash" aria-hidden="true">
+            <svg viewBox="0 0 200 160">
+              <defs><clipPath id="cwash"><circle cx="100" cy="92" r="32"/></clipPath></defs>
+              <rect x="48" y="6" width="104" height="148" rx="14" class="st"/>
+              <circle cx="66" cy="24" r="3" fill="#FF7A1A"/><circle cx="78" cy="24" r="3" class="st thin"/><rect x="108" y="18" width="32" height="12" rx="5" class="st thin"/>
+              <circle cx="100" cy="92" r="42" class="st"/><circle cx="100" cy="92" r="36" class="st thin" stroke-dasharray="3 5"/>
+              <g clip-path="url(#cwash)"><g class="ill-spin"><path d="M112 78c8-6 18 0 16 9s-16 10-20 3z" fill="#0AA6C8" opacity=".55"/><path d="M80 100c-3-10 8-16 15-10s2 18-7 17z" fill="#3EE6C3" opacity=".6"/></g><path class="ill-wave" d="M60 94q10-8 20 0t20 0 20 0 20 0 20 0 20 0V130H60z" fill="#0AA6C8" opacity=".35"/></g>
+              <circle cx="100" cy="92" r="32" class="st thin"/>
+            </svg>
+          </div>
+          <div class="bcard__body">
+            <h3>Lavadoras</h3>
+            <p>Cuando no desagua, no centrifuga, hace ruido o tira agua.</p>
+            <a class="link-cta" href="#contacto" data-wa data-msg="Hola, mi lavadora presenta una falla y quiero que la revisen.">Cuéntanos tu falla <i class="arr" aria-hidden="true">→</i></a>
+          </div>
+        </article>
+      </li>
+      <li class="bento__item bento__item--fridge" data-reveal="up" data-delay="80">
+        <article class="bcard tilt">
+          <div class="bcard__glow" aria-hidden="true"></div>
+          <div class="bcard__ill ill ill--fridge" aria-hidden="true">
+            <svg viewBox="0 0 200 160">
+              <rect x="64" y="6" width="72" height="148" rx="12" class="st"/>
+              <path d="M64 56H136" class="st"/><path d="M76 24v18M76 70v26" class="st thin" stroke-width="3" stroke-linecap="round"/>
+              <circle class="ill-led" cx="124" cy="20" r="3" fill="#4FD8F2"/>
+              <g class="ill-snow"><path d="M88 80l4 4m0-4l-4 4" class="st thin"/><path d="M108 70l4 4m0-4l-4 4" class="st thin"/><path d="M98 100l4 4m0-4l-4 4" class="st thin"/><path d="M118 94l4 4m0-4l-4 4" class="st thin"/><path d="M90 120l4 4m0-4l-4 4" class="st thin"/></g>
+            </svg>
+          </div>
+          <div class="bcard__body">
+            <h3>Refrigeradores</h3>
+            <p>Si ya no enfría, se escarcha de más o gotea.</p>
+            <a class="link-cta" href="#contacto" data-wa data-msg="Hola, mi refrigerador presenta una falla y quiero que lo revisen.">Cuéntanos tu falla <i class="arr" aria-hidden="true">→</i></a>
+          </div>
+        </article>
+      </li>
+      <li class="bento__item bento__item--stove" data-reveal="up" data-delay="160">
+        <article class="bcard tilt">
+          <div class="bcard__glow" aria-hidden="true"></div>
+          <div class="bcard__ill ill ill--stove" aria-hidden="true">
+            <svg viewBox="0 0 200 160">
+              <rect x="40" y="8" width="120" height="144" rx="12" class="st"/>
+              <circle cx="76" cy="40" r="15" class="st thin"/><circle cx="124" cy="40" r="15" class="st thin"/>
+              <g class="ill-flame"><path d="M76 40c-6-8-2-14 0-18 2 4 7 9 0 18z" fill="#FF7A1A"/></g>
+              <g class="ill-flame ill-flame--2"><path d="M124 40c-6-8-2-14 0-18 2 4 7 9 0 18z" fill="#FF9340"/></g>
+              <circle cx="64" cy="70" r="4" class="st thin"/><circle cx="88" cy="70" r="4" class="st thin"/><circle cx="112" cy="70" r="4" class="st thin"/><circle cx="136" cy="70" r="4" class="st thin"/>
+              <rect x="54" y="84" width="92" height="56" rx="8" class="st"/><rect class="ill-oven" x="62" y="92" width="76" height="40" rx="5" fill="#FF7A1A" opacity=".35"/>
+            </svg>
+          </div>
+          <div class="bcard__body">
+            <h3>Estufas y parrillas</h3>
+            <p>Quemadores que no prenden, horno que no calienta, flama irregular.</p>
+            <a class="link-cta" href="#contacto" data-wa data-msg="Hola, mi estufa presenta una falla y quiero que la revisen.">Cuéntanos tu falla <i class="arr" aria-hidden="true">→</i></a>
+          </div>
+        </article>
+      </li>
+      <li class="bento__item bento__item--dry" data-reveal="up" data-delay="80">
+        <article class="bcard tilt">
+          <div class="bcard__glow" aria-hidden="true"></div>
+          <div class="bcard__ill ill ill--dry" aria-hidden="true">
+            <svg viewBox="0 0 200 160">
+              <rect x="48" y="30" width="104" height="124" rx="14" class="st"/>
+              <circle cx="66" cy="46" r="3" fill="#FF7A1A"/><rect x="108" y="40" width="32" height="10" rx="5" class="st thin"/>
+              <circle cx="100" cy="100" r="34" class="st"/><circle cx="100" cy="100" r="26" class="st thin"/>
+              <g class="ill-spin ill-spin--slow"><path d="M108 90c7-5 15 0 13 8s-13 8-17 3z" fill="#0AA6C8" opacity=".55"/><path d="M84 108c-3-9 7-14 13-9s2 15-6 14z" fill="#FF7A1A" opacity=".5"/></g>
+              <g class="ill-heat"><path d="M74 24q-5-6 0-12t0-10" class="st thin" stroke="#FF7A1A"/><path d="M100 24q-5-6 0-12t0-10" class="st thin" stroke="#FF7A1A"/><path d="M126 24q-5-6 0-12t0-10" class="st thin" stroke="#FF7A1A"/></g>
+            </svg>
+          </div>
+          <div class="bcard__body">
+            <h3>Secadoras</h3>
+            <p>Cuando no calienta, no gira o la ropa sale húmeda.</p>
+            <a class="link-cta" href="#contacto" data-wa data-msg="Hola, mi secadora presenta una falla y quiero que la revisen.">Cuéntanos tu falla <i class="arr" aria-hidden="true">→</i></a>
+          </div>
+        </article>
+      </li>
+      <li class="bento__item bento__item--dish" data-reveal="up" data-delay="160">
+        <article class="bcard tilt">
+          <div class="bcard__glow" aria-hidden="true"></div>
+          <div class="bcard__ill ill ill--dish" aria-hidden="true">
+            <svg viewBox="0 0 200 160">
+              <rect x="40" y="10" width="120" height="140" rx="12" class="st"/>
+              <path d="M52 62h96M52 100h96" class="st thin"/>
+              <path d="M62 62v-14M78 62v-14M94 62v-14M110 62v-14M126 62v-14M138 62v-14" class="st thin"/>
+              <path class="ill-arc" d="M60 36q40-40 80 0" fill="none" stroke="#4FD8F2" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 8"/>
+              <path class="ill-arc ill-arc--2" d="M70 90q30-30 60 0" fill="none" stroke="#0AA6C8" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 8"/>
+              <circle cx="146" cy="24" r="3" fill="#FF7A1A"/>
+              <path d="M62 126h76" class="st"/>
+            </svg>
+          </div>
+          <div class="bcard__body">
+            <h3>Lavavajillas</h3>
+            <p>Si no lava bien, no desagua o no enciende.</p>
+            <a class="link-cta" href="#contacto" data-wa data-msg="Hola, mi lavavajillas presenta una falla y quiero que lo revisen.">Cuéntanos tu falla <i class="arr" aria-hidden="true">→</i></a>
+          </div>
+        </article>
+      </li>
+      <li class="bento__item bento__item--other" data-reveal="up" data-delay="240">
+        <article class="bcard bcard--dark tilt">
+          <div class="bcard__glow" aria-hidden="true"></div>
+          <div class="bcard__ill ill ill--other" aria-hidden="true">
+            <svg viewBox="0 0 200 160">
+              <circle cx="100" cy="80" r="50" fill="none" stroke="#4FD8F2" stroke-opacity=".3" stroke-dasharray="3 6"/>
+              <text x="100" y="102" text-anchor="middle" font-family="Sora, sans-serif" font-weight="800" font-size="70" fill="none" stroke="#4FD8F2" stroke-width="2">?</text>
+              <g class="ill-orbit"><g transform="translate(100 30)"><circle r="11" fill="#061A21" stroke="#FF7A1A" stroke-width="2"/><path d="M-4 4l8-8M2-6l5-1 1 5" stroke="#FF7A1A" stroke-width="2" fill="none" stroke-linecap="round"/></g></g>
+            </svg>
+          </div>
+          <div class="bcard__body">
+            <h3>¿Otro equipo?</h3>
+            <p>Si es de línea blanca, pregúntanos.</p>
+            <a class="link-cta" href="#contacto" data-wa data-msg="Hola, tengo un equipo de línea blanca con una falla. ¿Lo pueden revisar?">Escríbenos tu caso <i class="arr" aria-hidden="true">→</i></a>
+          </div>
+        </article>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- 5.5 PROCESO FIJO -->
+<section class="proceso" id="proceso" aria-labelledby="proceso-title" data-step="0" data-chapter>
+  <div class="proceso__stage">
+    <div class="proceso__bg" aria-hidden="true"></div>
+    <div class="container proceso__wrap">
+      <header class="proceso__head">
+        <p class="eyebrow eyebrow--dark">03 · Cómo trabajamos</p>
+        <h2 id="proceso-title">Del “ya no sirve” al “ya funciona”.</h2>
+      </header>
+      <div class="proceso__grid">
+        <div class="proceso__text">
+          <ol class="steps">
+            <li class="step" data-i="0"><span class="step__n">01</span><div class="step__b"><h3>Cuéntanos qué pasó</h3><p>Escríbenos por WhatsApp: equipo, marca y qué falla. Con eso empezamos.</p></div></li>
+            <li class="step" data-i="1"><span class="step__n">02</span><div class="step__b"><h3>Diagnóstico</h3><p>Revisamos el equipo y te explicamos qué tiene, en palabras simples.</p></div></li>
+            <li class="step" data-i="2"><span class="step__n">03</span><div class="step__b"><h3>Reparación</h3><p>Manos a la obra: reparamos con las piezas que tu equipo necesita.</p></div></li>
+            <li class="step" data-i="3"><span class="step__n">04</span><div class="step__b"><h3>En marcha</h3><p>Probamos que todo funcione y tu casa vuelve a su ritmo.</p></div></li>
+          </ol>
+          <div class="segs" aria-hidden="true"><span class="seg"><i></i></span><span class="seg"><i></i></span><span class="seg"><i></i></span><span class="seg"><i></i></span></div>
+          <a class="btn btn--spark proceso__cta" href="#contacto" data-wa data-msg="Hola, estoy listo para que revisen mi equipo."><span>Estoy listo, quiero mi revisión</span><i class="arr" aria-hidden="true">→</i></a>
+        </div>
+        <div class="proceso__visual pv" aria-hidden="true">
+          <div class="pv__machine">
+            <div class="machine machine--plain" id="procMachine" data-state="fail">
+              <div class="machine__enter"><div class="machine__tilt">
+                <svg class="ml" viewBox="0 0 400 520" focusable="false"><rect x="40" y="20" width="320" height="480" rx="36" fill="#0B2A34" stroke="#0AA6C8" stroke-width="2"/><circle cx="200" cy="300" r="104" fill="none" stroke="#0AA6C8" stroke-width="4"/></svg>
+              </div></div>
+            </div>
+          </div>
+          <div class="pv__ov pv__ov--0"><span class="bub bub--1">Hola, mi equipo ya no funciona…</span><span class="bub bub--2">Es una lavadora, ¿pueden revisarla?</span><span class="bub bub--3"><i></i><i></i><i></i></span></div>
+          <div class="pv__ov pv__ov--1"><span class="call call--1">MOTOR</span><span class="call call--2">BOMBA</span><span class="call call--3">TARJETA</span></div>
+          <div class="pv__ov pv__ov--2">
+            <svg class="gears" viewBox="0 0 120 120"><g class="gear gear--1"><circle cx="40" cy="44" r="22" class="st"/><circle cx="40" cy="44" r="8" class="st thin"/><path d="M40 16v8M40 64v8M12 44h8M60 44h8M20 24l6 6M54 58l6 6M20 64l6-6M54 30l6-6" class="st" stroke-width="3" stroke-linecap="round"/></g><g class="gear gear--2"><circle cx="86" cy="82" r="16" class="st"/><circle cx="86" cy="82" r="5" class="st thin"/><path d="M86 62v6M86 96v6M66 82h6M100 82h6M72 68l4 4M96 92l4 4M72 96l4-4M96 72l4-4" class="st" stroke-width="3" stroke-linecap="round"/></g></svg>
+            <svg class="pring" viewBox="0 0 80 80"><circle cx="40" cy="40" r="34" fill="none" stroke="#4FD8F2" stroke-opacity=".2" stroke-width="5"/><circle class="pring__arc" cx="40" cy="40" r="34" fill="none" stroke="#FF9340" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="100" transform="rotate(-90 40 40)"/></svg>
+          </div>
+          <div class="pv__ov pv__ov--3"><div class="pv__sparks" id="pvSparks"></div><span class="pv__ok">✓ TODO EN ORDEN</span></div>
+          <div class="pv__status"><span class="pv__s pv__s--0"><i></i>FALLA</span><span class="pv__s pv__s--1"><i></i>REVISANDO</span><span class="pv__s pv__s--2"><i></i>REPARANDO</span><span class="pv__s pv__s--3"><i></i>EN MARCHA</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5.6 CINEMA -->
+<section class="cine" id="cine" aria-labelledby="cine-title" data-chapter>
+  <div class="cine__stage">
+    <div class="cine__fallback" aria-hidden="true"><div class="machine machine--mini" id="cineMachine" data-state="check"><div class="machine__enter"><div class="machine__tilt"></div></div></div></div>
+    <div class="cine__media">
+      <img class="cine__img" id="cineImg" src="https://images.pexels.com/photos/38190070/pexels-photo-38190070.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Técnico revisando un electrodoméstico (imagen ilustrativa)" width="1200" height="1600" loading="lazy" decoding="async">
+      <div class="cine__veil" aria-hidden="true"></div>
+      <div class="cine__grid" aria-hidden="true"></div>
+    </div>
+    <div class="cine__corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <span class="cine__tag" aria-hidden="true">IMAGEN ILUSTRATIVA</span>
+    <div class="cine__copy">
+      <h2 id="cine-title" class="cine__title" data-cine-words>Tu línea blanca todavía tiene mucho por dar.</h2>
+      <a class="btn btn--spark cine__cta" href="#contacto" data-wa data-msg="Hola, quiero que revisen mi equipo de línea blanca."><span>Quiero que lo revisen</span><i class="arr" aria-hidden="true">→</i></a>
+    </div>
+  </div>
+</section>
+
+<!-- 5.7 PROMESAS -->
+<section class="promesas section section--paper" id="promesas" aria-labelledby="promesas-title" data-chapter>
+  <div class="container">
+    <header class="sec-head sec-head--center">
+      <p class="eyebrow">04 · Por qué escribirnos</p>
+      <h2 id="promesas-title" data-reveal="words">Escribirnos es la decisión fácil.</h2>
+    </header>
+    <div class="ring-wrap" id="ringWrap">
+      <ul class="ring" id="ring">
+        <li class="ring__card" style="--i:0"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat"/></svg><h3>WhatsApp directo</h3><p>Escríbenos y platicamos tu caso de tú a tú.</p></li>
+        <li class="ring__card" style="--i:1"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-bulb"/></svg><h3>Explicado en simple</h3><p>Te decimos qué falla y qué opciones hay, sin tecnicismos.</p></li>
+        <li class="ring__card" style="--i:2"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-time"/></svg><h3>Horario amplio</h3><p>Atendemos de 7:00 a 20:00 h para que no esperes de más.</p></li>
+        <li class="ring__card" style="--i:3"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg><h3>CDMX y Edomex</h3><p>Cubrimos la Ciudad de México y el Estado de México.</p></li>
+        <li class="ring__card" style="--i:4"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-all"/></svg><h3>Línea blanca completa</h3><p>Lavadoras, refrigeradores, estufas, secadoras y más.</p></li>
+      </ul>
+    </div>
+    <div class="center" data-reveal="up">
+      <a class="btn btn--spark" href="#contacto" data-wa data-msg="Hola, quiero contarles mi caso."><span>Clic aquí y cuéntanos tu caso</span><i class="arr" aria-hidden="true">→</i></a>
+    </div>
+  </div>
+</section>
+
+<!-- 5.8 COBERTURA -->
+<section class="cobertura section section--ink" id="cobertura" aria-labelledby="cobertura-title" data-chapter>
+  <div class="container">
+    <header class="sec-head">
+      <p class="eyebrow eyebrow--dark">05 · Cobertura</p>
+      <h2 id="cobertura-title" data-reveal="words">CDMX y Estado de México, a tu alcance.</h2>
+      <p class="lead lead--dark" data-reveal="up" data-delay="200">Dinos tu colonia o municipio y confirmamos que podamos atenderte.</p>
+    </header>
+    <div class="cobertura__grid">
+      <figure class="radar" data-reveal="scale">
+        <svg viewBox="0 0 420 420" role="img" aria-label="Representación esquemática de la zona de servicio: CDMX en el círculo interno y Estado de México en el anillo externo">
+          <defs>
+            <linearGradient id="gSweep" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#4FD8F2" stop-opacity="0"/><stop offset="1" stop-color="#4FD8F2" stop-opacity=".55"/></linearGradient>
+            <clipPath id="clipRadar"><circle cx="210" cy="210" r="200"/></clipPath>
+          </defs>
+          <circle cx="210" cy="210" r="200" fill="#0B2A34" fill-opacity=".5" stroke="#0AA6C8" stroke-opacity=".5"/>
+          <circle cx="210" cy="210" r="150" fill="none" stroke="#0AA6C8" stroke-opacity=".2"/>
+          <circle cx="210" cy="210" r="100" fill="#0AA6C8" fill-opacity=".06" stroke="#4FD8F2" stroke-opacity=".5"/>
+          <circle cx="210" cy="210" r="50" fill="none" stroke="#0AA6C8" stroke-opacity=".2"/>
+          <path d="M210 10V410M10 210H410" stroke="#0AA6C8" stroke-opacity=".18"/>
+          <g clip-path="url(#clipRadar)"><g class="radar__sweep"><path d="M210 210L210 10A200 200 0 0 0 68.6 68.6Z" fill="url(#gSweep)" opacity=".8"/><path d="M210 210V10" stroke="#4FD8F2" stroke-width="2"/></g></g>
+          <g class="pings">
+            <g style="--a:20"><circle class="ping__dot" cx="230.5" cy="153.6" r="4"/><circle class="ping__wave" cx="230.5" cy="153.6" r="4"/></g>
+            <g style="--a:70"><circle class="ping__dot" cx="313.4" cy="172.4" r="4"/><circle class="ping__wave" cx="313.4" cy="172.4" r="4"/></g>
+            <g style="--a:115"><circle class="ping__dot" cx="273.4" cy="239.6" r="4"/><circle class="ping__wave" cx="273.4" cy="239.6" r="4"/></g>
+            <g style="--a:160"><circle class="ping__dot" cx="261.3" cy="351" r="4"/><circle class="ping__wave" cx="261.3" cy="351" r="4"/></g>
+            <g style="--a:200"><circle class="ping__dot" cx="177.5" cy="299.3" r="4"/><circle class="ping__wave" cx="177.5" cy="299.3" r="4"/></g>
+            <g style="--a:245"><circle class="ping__dot" cx="60.5" cy="279.8" r="4"/><circle class="ping__wave" cx="60.5" cy="279.8" r="4"/></g>
+            <g style="--a:290"><circle class="ping__dot" cx="92.5" cy="167.2" r="4"/><circle class="ping__wave" cx="92.5" cy="167.2" r="4"/></g>
+            <g style="--a:330"><circle class="ping__dot" cx="122.5" cy="58.4" r="4"/><circle class="ping__wave" cx="122.5" cy="58.4" r="4"/></g>
+            <g style="--a:350"><circle class="ping__dot" cx="192.6" cy="111.5" r="4"/><circle class="ping__wave" cx="192.6" cy="111.5" r="4"/></g>
+          </g>
+          <circle cx="210" cy="210" r="5" fill="#FF7A1A"/>
+          <text x="210" y="222" class="radar__lbl" text-anchor="middle" dy="22">CDMX</text>
+          <text x="210" y="46" class="radar__lbl radar__lbl--out" text-anchor="middle">ESTADO DE MÉXICO</text>
+        </svg>
+        <figcaption>Representación esquemática de la zona de servicio</figcaption>
+      </figure>
+      <div class="clock" data-reveal="scale" data-delay="120">
+        <div class="clock__dial">
+          <svg viewBox="0 0 300 300" aria-hidden="true">
+            <circle cx="150" cy="150" r="120" fill="none" stroke="#0AA6C8" stroke-opacity=".2" stroke-width="14"/>
+            <circle cx="150" cy="150" r="136" fill="none" stroke="#0AA6C8" stroke-opacity=".35" stroke-dasharray="1 9.5"/>
+            <circle id="clockArc" class="clock__arc" cx="150" cy="150" r="120" fill="none" stroke="url(#gClock)" stroke-width="14" stroke-linecap="round" pathLength="100" stroke-dasharray="54.17 100" transform="rotate(15 150 150)"/>
+            <defs><linearGradient id="gClock" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF7A1A"/><stop offset="1" stop-color="#3EE6C3"/></linearGradient></defs>
+            <g id="clockNeedle" class="clock__needle"><path d="M150 150V40" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="150" cy="38" r="6" fill="#FF7A1A"/></g>
+            <circle cx="150" cy="150" r="7" fill="#fff"/>
+          </svg>
+          <div class="clock__center"><strong>7:00 — 20:00 h</strong><span>Horario de atención</span></div>
+        </div>
+        <p class="clock__live" id="clockLive" data-s="open"><i></i><span id="clockText">Estamos atendiendo ahora</span></p>
+      </div>
+    </div>
+    <div class="center" data-reveal="up">
+      <a class="btn btn--spark" href="#contacto" data-wa data-msg="Hola, quiero confirmar si dan servicio en mi colonia."><span>Quiero confirmar mi zona</span><i class="arr" aria-hidden="true">→</i></a>
+    </div>
+  </div>
+</section>
+
+<!-- 5.9 ARMA TU MENSAJE -->
+<section class="selector section section--white" id="diagnostico" aria-labelledby="diag-title" data-chapter>
+  <div class="container">
+    <header class="sec-head">
+      <p class="eyebrow">06 · En 10 segundos</p>
+      <h2 id="diag-title" data-reveal="words">Arma tu mensaje y mándalo por WhatsApp.</h2>
+    </header>
+    <div class="selector__grid">
+      <div class="selector__steps" data-needs-wa>
+        <fieldset class="sel-step">
+          <legend><b>1</b> ¿Qué equipo es?</legend>
+          <div class="chips" id="selEq" role="radiogroup" aria-label="Equipo">
+            <button type="button" class="opt" role="radio" aria-checked="false" data-v="lavadora"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wash"/></svg>Lavadora</button>
+            <button type="button" class="opt" role="radio" aria-checked="false" data-v="secadora"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-dry"/></svg>Secadora</button>
+            <button type="button" class="opt" role="radio" aria-checked="false" data-v="refrigerador"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-fridge"/></svg>Refrigerador</button>
+            <button type="button" class="opt" role="radio" aria-checked="false" data-v="estufa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-stove"/></svg>Estufa</button>
+            <button type="button" class="opt" role="radio" aria-checked="false" data-v="lavavajillas"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-dish"/></svg>Lavavajillas</button>
+            <button type="button" class="opt" role="radio" aria-checked="false" data-v="otro"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-other"/></svg>Otro</button>
+          </div>
+        </fieldset>
+        <div class="sel-collapse" id="selSymWrap"><div class="sel-collapse__in">
+          <fieldset class="sel-step">
+            <legend><b>2</b> ¿Qué le pasa?</legend>
+            <div class="chips" id="selSym" role="radiogroup" aria-label="Falla"></div>
+            <div class="sel-free" id="selFree" hidden><label for="selFreeTxt" class="sr-only">Cuéntanos qué equipo es y qué le pasa</label><textarea id="selFreeTxt" rows="3" maxlength="200" placeholder="Ej. Es una campana de cocina y no enciende"></textarea></div>
+            <p class="gas" id="selGas" hidden><b>Si hueles a gas:</b> cierra la llave de paso, ventila y no uses fuego ni interruptores. Después escríbenos.</p>
+          </fieldset>
+        </div></div>
+        <fieldset class="sel-step">
+          <legend><b>3</b> ¿En qué zona estás?</legend>
+          <div class="chips" id="selZone" role="radiogroup" aria-label="Zona">
+            <button type="button" class="opt" role="radio" aria-checked="false" data-v="CDMX">CDMX</button>
+            <button type="button" class="opt" role="radio" aria-checked="false" data-v="Estado de México">Estado de México</button>
+          </div>
+          <label for="selColonia" class="sr-only">Colonia o municipio (opcional)</label>
+          <input class="sel-input" id="selColonia" type="text" placeholder="Colonia o municipio (opcional)" autocomplete="address-level2" maxlength="60">
+        </fieldset>
+      </div>
+      <div class="selector__phone" data-needs-wa>
+        <div class="phone" aria-hidden="false">
+          <div class="phone__notch"></div>
+          <div class="phone__top"><span class="phone__av">RL</span><div><b>Reparación de línea blanca</b><small>en línea · 7:00 a 20:00 h</small></div></div>
+          <div class="phone__chat">
+            <div class="bubble bubble--in">¡Hola! Cuéntanos qué le pasa a tu equipo.</div>
+            <div class="bubble bubble--out" id="selBubble" aria-live="polite">Elige tu equipo para armar el mensaje…</div>
+          </div>
+        </div>
+        <a class="btn btn--spark" id="selSend" href="#" data-wa data-wa-dynamic aria-disabled="true" title="Elige tu equipo y qué le pasa"><span>Mandar este mensaje</span><i class="arr" aria-hidden="true">→</i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5.10 FAQ -->
+<section class="faq section section--paper" id="faq" aria-labelledby="faq-title" data-chapter>
+  <div class="container faq__wrap">
+    <header class="sec-head">
+      <p class="eyebrow">07 · Preguntas</p>
+      <h2 id="faq-title" data-reveal="words">Lo que más nos preguntan.</h2>
+    </header>
+    <div class="acc">
+      <div class="acc__item is-open" data-reveal="up">
+        <h3><button class="acc__btn" type="button" aria-expanded="true" aria-controls="faq-1" id="faq-b1"><span>¿Qué equipos reparan?</span><i aria-hidden="true"></i></button></h3>
+        <div class="acc__panel" id="faq-1" role="region" aria-labelledby="faq-b1"><div class="acc__in"><p>Trabajamos con línea blanca: lavadoras, secadoras, refrigeradores, estufas, lavavajillas y más. Si no ves el tuyo, escríbenos y te decimos.</p></div></div>
+      </div>
+      <div class="acc__item" data-reveal="up" data-delay="60">
+        <h3><button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-b2"><span>¿En qué zonas dan servicio?</span><i aria-hidden="true"></i></button></h3>
+        <div class="acc__panel" id="faq-2" role="region" aria-labelledby="faq-b2"><div class="acc__in"><p>En la Ciudad de México y el Estado de México. Dinos tu colonia o municipio por WhatsApp para confirmarlo.</p></div></div>
+      </div>
+      <div class="acc__item" data-reveal="up" data-delay="120">
+        <h3><button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-b3"><span>¿Cuál es el horario?</span><i aria-hidden="true"></i></button></h3>
+        <div class="acc__panel" id="faq-3" role="region" aria-labelledby="faq-b3"><div class="acc__in"><p>De 7:00 a 20:00 h. Si nos escribes fuera de horario, te respondemos al abrir.</p></div></div>
+      </div>
+      <div class="acc__item" data-reveal="up" data-delay="180">
+        <h3><button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-b4"><span>¿Cuánto cuesta una reparación?</span><i aria-hidden="true"></i></button></h3>
+        <div class="acc__panel" id="faq-4" role="region" aria-labelledby="faq-b4"><div class="acc__in"><p>Depende del equipo, la marca y la falla. Cuéntanos qué pasa y te orientamos por WhatsApp.</p></div></div>
+      </div>
+      <div class="acc__item" data-reveal="up" data-delay="240">
+        <h3><button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-5" id="faq-b5"><span>¿Cómo pido una revisión?</span><i aria-hidden="true"></i></button></h3>
+        <div class="acc__panel" id="faq-5" role="region" aria-labelledby="faq-b5"><div class="acc__in"><p>Escríbenos por WhatsApp con el equipo, la marca y qué falla, o usa el formulario de esta página. Te respondemos para coordinar.</p></div></div>
+      </div>
+      <div class="acc__item" data-reveal="up" data-delay="300">
+        <h3><button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-6" id="faq-b6"><span>Mi estufa huele a gas, ¿qué hago?</span><i aria-hidden="true"></i></button></h3>
+        <div class="acc__panel" id="faq-6" role="region" aria-labelledby="faq-b6"><div class="acc__in"><p>Cierra la llave de paso, ventila el lugar y no uses fuego ni interruptores. Cuando sea seguro, escríbenos.</p></div></div>
+      </div>
+    </div>
+    <div class="center" data-reveal="up">
+      <a class="btn btn--ink-line" href="#contacto" data-wa data-msg="Hola, tengo una duda sobre la reparación de un equipo."><span>¿Otra duda? Pregúntanos</span><i class="arr" aria-hidden="true">→</i></a>
+    </div>
+  </div>
+</section>
+
+<!-- 5.11 CIERRE Y CONTACTO -->
+<section class="contacto section section--ink" id="contacto" aria-labelledby="contacto-title" data-chapter>
+  <div class="aurora" aria-hidden="true"><i class="aurora__a"></i><i class="aurora__b"></i><i class="aurora__c"></i></div>
+  <svg class="bigdoor" viewBox="0 0 400 400" aria-hidden="true" focusable="false"><circle cx="200" cy="200" r="196" fill="none" stroke="#0AA6C8" stroke-width="2"/><circle cx="200" cy="200" r="180" fill="none" stroke="#4FD8F2" stroke-width="14" stroke-dasharray="2 11.3"/><circle cx="200" cy="200" r="150" fill="none" stroke="#0AA6C8" stroke-width="2" stroke-dasharray="6 8"/><circle cx="200" cy="200" r="120" fill="none" stroke="#0AA6C8" stroke-width="3"/><path d="M110 200c30-30 60 30 90 0s60 30 90 0" fill="none" stroke="#4FD8F2" stroke-width="3"/></svg>
+  <div class="container">
+    <header class="sec-head">
+      <p class="eyebrow eyebrow--dark">08 · Tu turno</p>
+      <h2 id="contacto-title" class="h2-xl">
+        <span class="mask" data-reveal="mask"><span class="mask__in">Tu equipo ya espera.</span></span>
+        <span class="mask" data-reveal="mask" data-delay="150"><span class="mask__in"><em class="grad-text">Cuéntanos qué pasó.</em></span></span>
+      </h2>
+    </header>
+    <div class="contacto__grid">
+      <div class="contacto__form glass" data-reveal="up">
+        <form id="leadForm" novalidate data-needs-wa>
+          <div class="field"><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" type="text" autocomplete="name" required minlength="2" maxlength="60" placeholder="¿Cómo te llamas?"><small class="field__err" role="alert"></small></div>
+          <div class="field"><label for="f-equipo">Equipo</label><select id="f-equipo" name="equipo" required><option value="">Elige tu equipo</option><option>Lavadora</option><option>Secadora</option><option>Refrigerador</option><option>Estufa / parrilla</option><option>Lavavajillas</option><option>Otro</option></select><small class="field__err" role="alert"></small></div>
+          <div class="field"><label for="f-zona">Zona</label><select id="f-zona" name="zona" required><option value="">Elige tu zona</option><option>CDMX</option><option>Estado de México</option></select><small class="field__err" role="alert"></small></div>
+          <div class="field"><label for="f-colonia">Colonia o municipio</label><input id="f-colonia" name="colonia" type="text" autocomplete="address-level2" required minlength="2" maxlength="60" placeholder="Ej. tu colonia o municipio"><small class="field__err" role="alert"></small></div>
+          <div class="field field--full"><label for="f-falla">¿Qué falla?</label><textarea id="f-falla" name="falla" rows="4" required minlength="5" maxlength="400" placeholder="Cuéntanos qué hace o qué dejó de hacer tu equipo"></textarea><small class="field__err" role="alert"></small></div>
+          <button class="btn btn--spark btn--block" id="leadBtn" type="submit"><span class="btn__label">Enviar mi caso por WhatsApp</span><i class="arr" aria-hidden="true">→</i><svg class="btn__check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button>
+          <p class="form-note">Se abrirá WhatsApp con tu mensaje listo. No guardamos tus datos.</p>
+        </form>
+        <p class="no-wa" hidden>Estamos preparando nuestro canal de WhatsApp. Vuelve en un momento.</p>
+      </div>
+      <aside class="contacto__side" data-reveal="up" data-delay="150">
+        <div class="arch">
+          <div class="arch__fallback" aria-hidden="true"></div>
+          <img id="archImg" src="https://images.pexels.com/photos/37492288/pexels-photo-37492288.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="Técnico reparando una pieza de un electrodoméstico (imagen ilustrativa)" width="900" height="1600" loading="lazy" decoding="async">
+          <span class="arch__chip arch__chip--1"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-time"/></svg>7:00 – 20:00 h</span>
+          <span class="arch__chip arch__chip--2"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>CDMX · Edomex</span>
+        </div>
+        <ul class="contact-data">
+          <li><span>WhatsApp</span><strong>55 2196 9152</strong></li>
+          <li><span>Horario</span><strong>De 7:00 a 20:00 h</strong></li>
+          <li><span>Zona</span><strong>CDMX y Estado de México</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- 5.12 PIE -->
+<footer class="footer" aria-label="Pie de página">
+  <div class="container">
+    <p class="footer__big" aria-hidden="true" id="footBig">EN MARCHA</p>
+    <div class="footer__row">
+      <div class="footer__brand">
+        <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="16" fill="#061A21" stroke="#0AA6C8" stroke-width="2"/><circle cx="32" cy="35" r="15" fill="none" stroke="#0AA6C8" stroke-width="3"/><path d="M20 35c4-5 8 5 12 0s8 5 12 0" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><circle cx="17" cy="14" r="2.5" fill="#FF7A1A"/><circle cx="25" cy="14" r="2.5" fill="#fff" opacity=".5"/><rect x="36" y="11.5" width="14" height="5" rx="2.5" fill="#fff" opacity=".18"/></svg>
+        <div><strong>Reparación de línea blanca</strong><p>CDMX y Estado de México · De 7:00 a 20:00 h</p></div>
+      </div>
+      <nav class="footer__nav" aria-label="Secciones">
+        <a href="#falla">Cuando falla</a><a href="#equipos">Equipos</a><a href="#proceso">Proceso</a><a href="#cobertura">Cobertura</a><a href="#diagnostico">Tu mensaje</a><a href="#faq">Preguntas</a><a href="#contacto">Contacto</a>
+      </nav>
+      <button class="totop" id="toTop" type="button" aria-label="Volver arriba"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="none" stroke="#0AA6C8" stroke-opacity=".25" stroke-width="3"/><circle id="toTopArc" cx="24" cy="24" r="21" fill="none" stroke="#3EE6C3" stroke-width="3" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" transform="rotate(-90 24 24)"/></svg><span>↑</span></button>
+    </div>
+    <p class="footer__copy">© <span id="year">2026</span> Reparación de línea blanca. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<div class="wa-float" id="waFloat" data-needs-wa>
+  <p class="wa-float__tip" id="waTip" role="note">¿Se descompuso algo? Escríbenos<button type="button" class="wa-float__x" id="waTipX" aria-label="Cerrar aviso">×</button></p>
+  <a class="wa-float__btn" href="#contacto" data-wa data-msg="Hola, quiero que revisen un equipo de línea blanca." aria-label="Escribir por WhatsApp">
+    <span class="wa-float__ring" aria-hidden="true"></span><span class="wa-float__ring wa-float__ring--2" aria-hidden="true"></span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+  </a>
+</div>
+
+</body>
+</html>
